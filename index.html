@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal | Zamzam Coolers</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <!-- TOP HEADER with LEFT MENU BUTTON (ref image) -->
+    <!-- TOP HEADER with LEFT MENU BUTTON (only on mobile) -->
+  <header class="top-header">
+    <div class="container top-header-inner">
+      <!-- menu button left – hidden on desktop -->
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+        <span>Menu</span>
+      </button>
+
+      <a href="index.html" class="logo"><img src="images/logo.webp" alt="Royal Logo"></a>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search the store" />
+        <button aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+
+      <div class="top-actions">
+        <div class="phone-block">
+          <span class="phone-label">Available 24/7 at</span>
+          <span class="phone-number">(0332-3245832)</span>
+        </div>
+        <button class="icon-btn" aria-label="Wishlist">
+          <i class="fas fa-heart" style="font-size:18px;"></i>
+          <span class="icon-text">Wish Lists</span>
+        </button>
+        <button class="icon-btn" aria-label="Sign In">
+          <i class="fas fa-user" style="font-size:18px;"></i>
+          <span class="icon-text">Sign In</span>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart">
+          <i class="fas fa-shopping-cart" style="font-size:16px;"></i>
+          <span class="cart-count">0</span>
+          <span class="icon-text cart-text">Cart</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV (toggled by menu button) -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html#gifts">🎁 Gift Packs</a>
+    <a href="index.html#coolers">Zamzam Coolers</a>
+    <a href="index.html#qawah">Qawah Warmer</a>
+    <a href="index.html#iceboxes">Coolers / Iceboxes</a>
+    <a href="index.html#hotpots">Hotpots</a>
+    <a href="index.html#flasks">Tea Flasks</a>
+    <a href="index.html#carriers">Food Carriers</a>
+    <a href="index.html#accessories">Accessories</a>
+    <a href="index.html#deals">🏷️ Deals</a>
+    <a href="branding.html" class="active">Corporate Branding</a>
+  </div>
+
+  <!-- DESKTOP NAV -->
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <ul>
+        <li class="highlight"><a href="index.html#gifts">🎁 Gift Packs</a></li>
+        <li class="highlight"><a href="index.html#coolers">Zamzam Coolers</a></li>
+        <li class="highlight"><a href="index.html#qawah">Qawah Warmer</a></li>
+        <li><a href="index.html#iceboxes">Coolers / Iceboxes</a></li>
+        <li><a href="index.html#hotpots">Hotpots</a></li>
+        <li><a href="index.html#flasks">Tea Flasks</a></li>
+        <li><a href="index.html#carriers">Food Carriers</a></li>
+        <li><a href="index.html#accessories">Accessories</a></li>
+        <li><a href="index.html#deals">🏷️ Deals</a></li>
+        <li><a href="branding.html" class="nav-link active">Corporate Branding</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-decor left-decor"></div>
+    <div class="hero-decor right-decor"></div>
+    <img class="hero-image" src="images/hero-banner.png" alt="Zam Zam for Kids">
+   
+    </div>
+    <div class="hero-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- Feature strip -->
+  <section class="features">
+    <div class="container features-inner">
+      <div class="feature">
+        <div class="feature-icon">🌾</div>
+        <h4>Food Grade</h4>
+        <p>All products are made from food grade BPA free materials.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">✅</div>
+        <h4>Quality Guaranteed</h4>
+        <p>We double check our products so that you don't need to.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🚚</div>
+        <h4>Fast Shipping</h4>
+        <p>We offer fast shipping country wide.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🏅</div>
+        <h4>Certified</h4>
+        <p>Our products are 100% certified.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Royal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
